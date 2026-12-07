@@ -8,7 +8,7 @@
 :root {
   --black: #000000;
   --white: #ffffff;
-  --teal: #317d6e;       /* Mandala Teal */
+  --teal: #317c6e;       /* Mandala Teal (one step darker than #317d6e so small text on off-white passes WCAG AA, 4.52:1) */
   --brick: #923729;      /* Brick Red */
   --brown: #3f1f15;      /* Deep Brown */
   --copper: #845436;     /* Copper */
